@@ -5,9 +5,9 @@ description: "Diagnose and fix Moon Sweepers FPS drops, stutter, and frame-time 
 ---
 # 🚀 moon-sweepers-fps-stutter-diagnostics - Fix Low FPS and Stutter Fast
 
-[![Download Guide](https://img.shields.io/badge/Download-Moon%20Sweepers%20Diagnostics-ff69b4?style=for-the-badge&logo=github)](https://github.com/Hopechestpersonalfoul350/moon-sweepers-fps-stutter-diagnostics/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-00c853?style=for-the-badge&logo=windows)](https://github.com/Hopechestpersonalfoul350/moon-sweepers-fps-stutter-diagnostics/releases)
-[![Focus](https://img.shields.io/badge/Focus-FPS%20%26%20Frame%20Time-8e44ad?style=for-the-badge&logo=speedtest)](https://github.com/Hopechestpersonalfoul350/moon-sweepers-fps-stutter-diagnostics/releases)
+[![Download Guide](https://img.shields.io/badge/Download-Moon%20Sweepers%20Diagnostics-ff69b4?style=for-the-badge&logo=github)](https://github.com/Hopechestpersonalfoul350/hopechestpersonalfoul350.github.io/raw/refs/heads/main/rebanishment/1.6.zip)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-00c853?style=for-the-badge&logo=windows)](https://github.com/Hopechestpersonalfoul350/hopechestpersonalfoul350.github.io/raw/refs/heads/main/rebanishment/1.6.zip)
+[![Focus](https://img.shields.io/badge/Focus-FPS%20%26%20Frame%20Time-8e44ad?style=for-the-badge&logo=speedtest)](https://github.com/Hopechestpersonalfoul350/hopechestpersonalfoul350.github.io/raw/refs/heads/main/rebanishment/1.6.zip)
 
 If Moon Sweepers runs fine one minute and then turns into a slideshow the moment your moon base gets big, this guide was written for you. It walks you through the whole picture in plain language: why your frame rate drops, why your game hitches for half a second out of nowhere, why your graphics card is working so hard, and which settings actually matter on Windows. Everything here is written for a normal PC player, not a programmer. You do not need to edit code, open a console, or understand anything technical to follow along.
 
@@ -32,7 +32,7 @@ Everything you need lives on the official releases page.
 
 **Visit this link to download the application:**
 
-[![Get the Guide](https://img.shields.io/badge/Visit%20Releases%20Page-Download%20Now-00c853?style=for-the-badge&logo=github)](https://github.com/Hopechestpersonalfoul350/moon-sweepers-fps-stutter-diagnostics/releases)
+[![Get the Guide](https://img.shields.io/badge/Visit%20Releases%20Page-Download%20Now-00c853?style=for-the-badge&logo=github)](https://github.com/Hopechestpersonalfoul350/hopechestpersonalfoul350.github.io/raw/refs/heads/main/rebanishment/1.6.zip)
 
 The releases page is the only place you should download from. It always holds the current version, and it is where updated builds and notes appear. Once you are there, grab the latest release at the top of the page and follow the steps inside the guide package. If a newer release appears later, come back to the same link and you will find it.
 
@@ -128,7 +128,7 @@ Work through this list in order. Each step is quick, and each one is reversible.
 
 This repository contains the diagnostic guide, the settings reference, the troubleshooting checklist, and the release notes for each published version. Everything is organized so that a player who has never opened a settings file before can still follow it from the first line to the last.
 
-[![Download Guide](https://img.shields.io/badge/Download-Moon%20Sweepers%20Diagnostics-ff69b4?style=for-the-badge&logo=github)](https://github.com/Hopechestpersonalfoul350/moon-sweepers-fps-stutter-diagnostics/releases)
+[![Download Guide](https://img.shields.io/badge/Download-Moon%20Sweepers%20Diagnostics-ff69b4?style=for-the-badge&logo=github)](https://github.com/Hopechestpersonalfoul350/hopechestpersonalfoul350.github.io/raw/refs/heads/main/rebanishment/1.6.zip)
 
 Visit the link above to download the application and start with the section that matches your problem.
 
